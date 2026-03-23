@@ -1,0 +1,34 @@
+{
+  "name": "bankr-monitor-skill",
+  "version": "0.1.0",
+  "description": "MCP skill + watchlist + optional autobuy config for Bankr hot/trending-style signals (pairs with BankrMonitor)",
+  "type": "module",
+  "bin": {
+    "bankr-monitor-mcp": "./src/mcp-server.js"
+  },
+  "scripts": {
+    "start": "node src/mcp-server.js",
+    "poll": "node src/poll-watchlist.js",
+    "lint": "node --check src/mcp-server.js && node --check src/store.js && node --check src/bankr-api.js && node --check src/poll-watchlist.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "dotenv": "^16.4.5",
+    "zod": "^3.24.0"
+  },
+  "keywords": [
+    "bankr",
+    "mcp",
+    "cursor",
+    "base",
+    "defi"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rayblancoeth/bankr-monitor-skill.git"
+  }
+}
